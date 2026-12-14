@@ -1,0 +1,33 @@
+// Woodworking crafts and techniques on Wikidata (CC0) with Wikipedia articles in at least 2 languages, gathered 14 December 2026. Pictures: Wikimedia Commons.
+// [name, Wikidata id without Q, year, Commons picture, English Wikipedia title, Wikipedia languages, extra (formula, atomic number or code), number (speakers), country or region, field, invented by , made from , used for]
+(window.EDU = window.EDU || {})["craft"] = [
+["wood carving",337907,0,"Porte Hugues Sambin.jpg","Wood carving",50,"",0,"","genre of sculpture|carving|woodworking|process|activity|art genre","" ,"" ,""],
+["intarsia",832266,0,"Chorgestühl St. Martin Memmingen - Intarsien (10).JPG","Intarsia",30,"",0,"","woodworking|artistic technique|damascening|furniture design|marquetry|handicraft","" ,"" ,""],
+["woodturning",278156,0,"Woodturning Indonesia.jpg","Woodturning",20,"",0,"","woodworking|craft","" ,"" ,""],
+["misericord",1938805,0,"Misericordiastall.JPG","Misericord",18,"",0,"","wood carving","" ,"wood" ,""],
+["yakisugi",11567648,0,"Surface of Yakisugi.jpg","Yakisugi",16,"",0,"","wood finishing|woodworking|charring|technique","" ,"" ,"wood preservation"],
+["hewing",5748404,0,"Northeim 2005-09-17 Fachwerk-05.jpg","Hewing",12,"",0,"","woodworking|manufacturing process|structural wood","" ,"" ,""],
+["joinery",2183679,0,"Timber Mortising Machine.jpg","Joinery",12,"",0,"","skilled trade|woodworking|craft","" ,"" ,""],
+["guitar maker",450202,0,"","Classical guitar making",8,"",0,"","guitar making|luthier|lutherie|activity|profession","" ,"" ,""],
+["lofting",592062,0,"Finn hull.svg","",7,"",0,"","lofting|naval architecture|design","" ,"" ,""],
+["chainsaw carving",3476537,0,"Chainsaw art.jpg","Chainsaw carving",7,"",0,"","wood carving|art genre|form of art|art of sculpture","" ,"trunk" ,""],
+["root carving",1030213,0,"A root-carving table.jpg","Root carving",7,"",0,"","woodworking|art genre","" ,"" ,""],
+["lutherie",3267878,0,"Workshop luthier.jpg","",6,"",0,"","woodworking","" ,"" ,""],
+["furniture construction",1957814,0,"","",6,"",0,"","woodworking|economic activity|industry|industrial manufacturing|art genre","" ,"" ,""],
+["Dilukai",4161620,0,"Dilukai from the Caroline Islands, Belau (Palau), 19th-early 20th century, Metropolitan Museum of Art.jpg","Dilukai",6,"",0,"","wood carving","" ,"" ,""],
+["Heat bending of wood",5693248,0,"USAID Measuring Impact Conservation Enterprise Retrospective (Philippines; Nagkakaisang Tribu ng Palawan) (25421842347).jpg","Heat bending of wood",5,"",0,"","folding|woodworking","" ,"" ,""],
+["certosina",5065283,0,"Deckelkasten KGM 43-12.jpg","Certosina",5,"",0,"","intarsia","" ,"" ,""],
+["gilded woodcarving in Portugal and Brazil",10377951,0,"Tibaes Church Interior.JPG","Gilded woodcarving in Portugal",5,"",0,"","wood carving","" ,"" ,""],
+["violin making and maintenance",2975883,0,"Atelier dun luthier (1), Mirecourt, 2013.jpg","Violin making and maintenance",5,"",0,"","lutherie|activity","" ,"" ,""],
+["Byeongpung",126254151,0,"Byeongpung, landscape painting by Jangdeok.jpg","Byeongpung",4,"",0,"","woodworking","" ,"" ,""],
+["Treen",1291830,0,"Treen snuff.jpg","Treen",4,"",0,"","woodworking","" ,"" ,""],
+["Teochew woodcarving",7701004,0,"","Teochew woodcarving",4,"",0,"","wood carving","" ,"" ,""],
+["green woodworking",12314479,0,"","Green woodworking",3,"",0,"","woodworking","" ,"" ,""],
+["Carpenter's Joy",10672673,0,"Asknäs Ekerö 2012b.jpg","",3,"",0,"","woodworking|decor|architecture","" ,"" ,""],
+["bodging",4936514,0,"The Bodger's Hut at Amberley Working Museum - geograph.org.uk - 1245569.jpg","Bodging",3,"",0,"","green woodworking","" ,"" ,""],
+["Cheb relief intarsia",25406193,0,"Cheb relief intarsia - Allegories of months 1.jpg","",2,"",0,"","relief intarsia","" ,"bone|yew wood|boxwood|talc|Prunus|ebony" ,"chess box|backgammon|casket|stock|cabinetry|decoration"],
+["Wood carving in Belarus",41081551,0,"","",2,"",0,"","wood carving","" ,"" ,""],
+["therming",105070616,0,"Figure 1 Horais.jpg","Therming",2,"",0,"","woodturning","" ,"" ,""],
+["ichii ittō bori",10863813,1900,"","",2,"",0,"Japan","woodwork|Traditional Crafts of Japan|Traditional Crafts of Japan (as designated by the Minister of Economy, Trade and Industry)|wood carving","" ,"yew wood" ,""],
+["relief carving",7311091,0,"Vikingshiprelief.jpg","Relief carving",2,"",0,"","wood carving","" ,"" ,""]
+];
